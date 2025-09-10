@@ -1,2076 +1,568 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luna Rose - Exclusive Content Creator</title>
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>✨ ULTIMATE CRINGE POST ✨</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-        
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Indie+Flower&display=swap');
         
         body {
-            font-family: 'Inter', sans-serif;
-            background: linear-gradient(to bottom, #11111b, #000000);
-            color: white;
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-        
-        .bg-gradient-to-b {
-            background: linear-gradient(to bottom, #11111b, #000000);
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .text-gradient {
-            background: linear-gradient(to right, #a78bfa, #f472b6);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
-        
-        .container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-        
-        .fixed {
-            position: fixed;
-        }
-        
-        .w-full {
-            width: 100%;
-        }
-        
-        .h-16 {
-            height: 4rem;
-        }
-        
-        .flex {
+            background: linear-gradient(to right, #ff6ed4, #6ed4ff, #d46eff);
+            font-family: 'Comic Neue', cursive;
+            margin: 0;
+            padding: 20px;
             display: flex;
-        }
-        
-        .items-center {
+            justify-content: center;
             align-items: center;
+            min-height: 100vh;
+            background-attachment: fixed;
+            animation: rainbow 5s infinite;
         }
         
-        .justify-between {
-            justify-content: space-between;
+        @keyframes rainbow {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
         }
         
-        .px-4 {
-            padding-left: 1rem;
-            padding-right: 1rem;
-        }
-        
-        .py-2 {
-            padding-top: 0.5rem;
-            padding-bottom: 0.5rem;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .font-medium {
-            font-weight: 500;
-        }
-        
-        .transition-colors {
-            transition: color 0.2s ease;
-        }
-        
-        .hover\:text-white:hover {
-            color: white;
-        }
-        
-        .text-gray-300 {
-            color: #d1d5db;
-        }
-        
-        .text-white {
-            color: white;
-        }
-        
-        .bg-black\/80 {
-            background-color: rgba(0, 0, 0, 0.8);
-        }
-        
-        .backdrop-blur-sm {
-            backdrop-filter: blur(8px);
-        }
-        
-        .z-50 {
-            z-index: 50;
-        }
-        
-        .border-b {
-            border-bottom: 1px solid;
-        }
-        
-        .border-purple-900\/50 {
-            border-color: rgba(88, 28, 135, 0.5);
-        }
-        
-        .ml-10 {
-            margin-left: 2.5rem;
-        }
-        
-        .space-x-8 > * + * {
-            margin-left: 2rem;
-        }
-        
-        .px-3 {
-            padding-left: 0.75rem;
-            padding-right: 0.75rem;
-        }
-        
-        .py-2 {
-            padding-top: 0.5rem;
-            padding-bottom: 0.5rem;
-        }
-        
-        .rounded-md {
-            border-radius: 0.375rem;
-        }
-        
-        .text-sm {
-            font-size: 0.875rem;
-        }
-        
-        .hidden {
-            display: none;
-        }
-        
-        .md\:block {
-            display: block;
-        }
-        
-        .h-screen {
-            height: 100vh;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .px-4 {
-            padding-left: 1rem;
-            padding-right: 1rem;
-        }
-        
-        .relative {
+        .post-container {
+            width: 90%;
+            max-width: 500px;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            padding: 20px;
             position: relative;
-        }
-        
-        .overflow-hidden {
             overflow: hidden;
+            border: 5px dashed #ff69b4;
         }
         
-        .z-0 {
-            z-index: 0;
-        }
-        
-        .absolute {
+        .post-container::before {
+            content: "";
             position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            background: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+            z-index: -1;
+            filter: blur(10px);
+            opacity: 0.7;
+            animation: spin 10s linear infinite;
         }
         
-        .inset-0 {
-            top: 0;
-            right: 0;
-            bottom: 0;
-            left: 0;
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
         }
         
-        .bg-purple-900\/20 {
-            background-color: rgba(107, 33, 168, 0.2);
-        }
-        
-        .bg-pink-900\/20 {
-            background-color: rgba(114, 28, 113, 0.2);
-        }
-        
-        .w-64 {
-            width: 16rem;
-        }
-        
-        .h-64 {
-            height: 16rem;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .mix-blend-multiply {
-            mix-blend-mode: multiply;
-        }
-        
-        .filter {
-            filter: blur(96px);
-        }
-        
-        .opacity-20 {
-            opacity: 0.2;
-        }
-        
-        .animate-blob {
-            animation: blob 7s infinite;
-        }
-        
-        .animation-delay-2000 {
-            animation-delay: 2s;
-        }
-        
-        .animation-delay-4000 {
-            animation-delay: 4s;
-        }
-        
-        .z-10 {
-            z-index: 10;
-        }
-        
-        .max-w-4xl {
-            max-width: 56rem;
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .mb-6 {
-            margin-bottom: 1.5rem;
-        }
-        
-        .text-5xl {
-            font-size: 3rem;
-            line-height: 1;
-        }
-        
-        .md\:text-7xl {
-            font-size: 4.5rem;
-            line-height: 1;
-        }
-        
-        .font-extrabold {
-            font-weight: 800;
-        }
-        
-        .mb-10 {
-            margin-bottom: 2.5rem;
-        }
-        
-        .text-xl {
-            font-size: 1.25rem;
-            line-height: 1.75rem;
-        }
-        
-        .md\:text-2xl {
-            font-size: 1.5rem;
-            line-height: 2rem;
-        }
-        
-        .text-gray-300 {
-            color: #d1d5db;
-        }
-        
-        .max-w-2xl {
-            max-width: 42rem;
-        }
-        
-        .mb-12 {
-            margin-bottom: 3rem;
-        }
-        
-        .flex {
+        .user-header {
             display: flex;
-        }
-        
-        .flex-col {
-            flex-direction: column;
-        }
-        
-        .sm\:flex-row {
-            flex-direction: row;
-        }
-        
-        .justify-center {
-            justify-content: center;
-        }
-        
-        .gap-4 {
-            gap: 1rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .hover\:from-purple-700:hover {
-            background: linear-gradient(to right, #7e22ce, #ec4899);
-        }
-        
-        .hover\:to-pink-700:hover {
-            background: linear-gradient(to right, #8b5cf6, #db2777);
-        }
-        
-        .text-white {
-            color: white;
-        }
-        
-        .text-lg {
-            font-size: 1.125rem;
-            line-height: 1.75rem;
-        }
-        
-        .px-8 {
-            padding-left: 2rem;
-            padding-right: 2rem;
-        }
-        
-        .py-4 {
-            padding-top: 1rem;
-            padding-bottom: 1rem;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .transition-all {
-            transition: all 0.2s ease;
-        }
-        
-        .hover\:scale-105:hover {
-            transform: scale(1.05);
-        }
-        
-        .shadow-2xl {
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-        }
-        
-        .shadow-purple-500\/30 {
-            box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
-        }
-        
-        .inline-flex {
-            display: inline-flex;
-        }
-        
-        .items-center {
             align-items: center;
-        }
-        
-        .mr-2 {
-            margin-right: 0.5rem;
-        }
-        
-        .h-5 {
-            height: 1.25rem;
-        }
-        
-        .w-5 {
-            width: 1.25rem;
-        }
-        
-        .mb-2 {
-            margin-bottom: 0.5rem;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .absolute {
-            position: absolute;
-        }
-        
-        .bottom-8 {
-            bottom: 2rem;
-        }
-        
-        .left-1\/2 {
-            left: 50%;
-        }
-        
-        .transform {
-            transform: translate(-50%, 0);
-        }
-        
-        .animate-bounce {
-            animation: bounce 1s infinite;
-        }
-        
-        .text-purple-400 {
-            color: #a78bfa;
-        }
-        
-        .py-20 {
-            padding-top: 5rem;
-            padding-bottom: 5rem;
-        }
-        
-        .bg-black {
-            background-color: #000000;
-        }
-        
-        .mb-16 {
-            margin-bottom: 4rem;
-        }
-        
-        .text-3xl {
-            font-size: 1.875rem;
-            line-height: 2.25rem;
-        }
-        
-        .md\:text-4xl {
-            font-size: 2.25rem;
-            line-height: 2.5rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .w-24 {
-            width: 6rem;
-        }
-        
-        .h-1 {
-            height: 0.25rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .grid {
-            display: grid;
-        }
-        
-        .md\:grid-cols-2 {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-        
-        .gap-12 {
-            gap: 3rem;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .relative {
-            position: relative;
-        }
-        
-        .rounded-2xl {
-            border-radius: 1rem;
-        }
-        
-        .overflow-hidden {
-            overflow: hidden;
-        }
-        
-        .shadow-2xl {
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-        }
-        
-        .shadow-purple-500\/10 {
-            box-shadow: 0 0 20px rgba(168, 85, 247, 0.1);
-        }
-        
-        .border {
-            border-width: 1px;
-        }
-        
-        .border-purple-900\/30 {
-            border-color: rgba(88, 28, 135, 0.3);
-        }
-        
-        .aspect-w-9 {
-            position: relative;
-            padding-top: 111.11111111%;
-        }
-        
-        .aspect-h-16 {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-        }
-        
-        .bg-gradient-to-br {
-            background: linear-gradient(to bottom right, #6d28d9, #831843);
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .justify-center {
-            justify-content: center;
-        }
-        
-        .text-white\/70 {
-            color: rgba(255, 255, 255, 0.7);
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .text-2xl {
-            font-size: 1.5rem;
-            line-height: 2rem;
-        }
-        
-        .absolute {
-            position: absolute;
-        }
-        
-        .inset-0 {
-            top: 0;
-            right: 0;
-            bottom: 0;
-            left: 0;
-        }
-        
-        .bg-gradient-to-t {
-            background: linear-gradient(to top, #000000, transparent);
-        }
-        
-        .opacity-60 {
-            opacity: 0.6;
-        }
-        
-        .bottom-4 {
-            bottom: 1rem;
-        }
-        
-        .left-4 {
-            left: 1rem;
-        }
-        
-        .right-4 {
-            right: 1rem;
-        }
-        
-        .text-white {
-            color: white;
-        }
-        
-        .mb-1 {
-            margin-bottom: 0.25rem;
-        }
-        
-        .text-xl {
-            font-size: 1.25rem;
-            line-height: 1.75rem;
-        }
-        
-        .text-purple-200 {
-            color: #ddd6fe;
-        }
-        
-        .text-sm {
-            font-size: 0.875rem;
-            line-height: 1.25rem;
-        }
-        
-        .text-gray-300 {
-            color: #d1d5db;
-        }
-        
-        .mb-6 {
-            margin-bottom: 1.5rem;
-        }
-        
-        .text-lg {
-            font-size: 1.125rem;
-            line-height: 1.75rem;
-        }
-        
-        .leading-relaxed {
-            line-height: 1.625;
-        }
-        
-        .grid {
-            display: grid;
-        }
-        
-        .grid-cols-2 {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-        
-        .gap-4 {
-            gap: 1rem;
-        }
-        
-        .mt-8 {
-            margin-top: 2rem;
-        }
-        
-        .bg-gray-900\/50 {
-            background-color: rgba(23, 23, 31, 0.5);
-        }
-        
-        .p-5 {
-            padding: 1.25rem;
-        }
-        
-        .rounded-xl {
-            border-radius: 0.75rem;
-        }
-        
-        .border {
-            border-width: 1px;
-        }
-        
-        .border-purple-900\/30 {
-            border-color: rgba(88, 28, 135, 0.3);
-        }
-        
-        .text-3xl {
-            font-size: 1.875rem;
-            line-height: 2.25rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-2 {
-            margin-bottom: 0.5rem;
-        }
-        
-        .text-purple-400 {
-            color: #a78bfa;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .text-pink-400 {
-            color: #f472b6;
-        }
-        
-        .py-20 {
-            padding-top: 5rem;
-            padding-bottom: 5rem;
-        }
-        
-        .bg-gradient-to-b {
-            background: linear-gradient(to bottom, #000000, #11111b);
-        }
-        
-        .max-w-6xl {
-            max-width: 72rem;
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .mb-16 {
-            margin-bottom: 4rem;
-        }
-        
-        .text-3xl {
-            font-size: 1.875rem;
-            line-height: 2.25rem;
-        }
-        
-        .md\:text-4xl {
-            font-size: 2.25rem;
-            line-height: 2.5rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .max-w-2xl {
-            max-width: 42rem;
-        }
-        
-        .mt-4 {
-            margin-top: 1rem;
-        }
-        
-        .w-24 {
-            width: 6rem;
-        }
-        
-        .h-1 {
-            height: 0.25rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .grid {
-            display: grid;
-        }
-        
-        .md\:grid-cols-3 {
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-        }
-        
-        .gap-8 {
-            gap: 2rem;
-        }
-        
-        .bg-gray-900\/50 {
-            background-color: rgba(23, 23, 31, 0.5);
-        }
-        
-        .rounded-xl {
-            border-radius: 0.75rem;
-        }
-        
-        .overflow-hidden {
-            overflow: hidden;
-        }
-        
-        .border {
-            border-width: 1px;
-        }
-        
-        .border-purple-900\/30 {
-            border-color: rgba(88, 28, 135, 0.3);
-        }
-        
-        .hover\:border-purple-500\/50:hover {
-            border-color: rgba(139, 92, 246, 0.5);
-        }
-        
-        .transition-all {
-            transition: all 0.2s ease;
-        }
-        
-        .transform {
-            transform: translate(0, 0);
-        }
-        
-        .hover\:-translate-y-1:hover {
-            transform: translate(0, -0.25rem);
-        }
-        
-        .h-48 {
-            height: 12rem;
-        }
-        
-        .bg-gradient-to-br {
-            background: linear-gradient(to bottom right, #6d28d9, #4c1d95);
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .justify-center {
-            justify-content: center;
-        }
-        
-        .text-pink-400 {
-            color: #f472b6;
-        }
-        
-        .h-12 {
-            height: 3rem;
-        }
-        
-        .w-12 {
-            width: 3rem;
-        }
-        
-        .p-6 {
-            padding: 1.5rem;
-        }
-        
-        .text-xl {
-            font-size: 1.25rem;
-            line-height: 1.75rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-3 {
-            margin-bottom: 0.75rem;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .space-y-2 > * + * {
-            margin-top: 0.5rem;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-start {
-            align-items: flex-start;
-        }
-        
-        .mt-1 {
-            margin-top: 0.25rem;
-        }
-        
-        .mr-2 {
-            margin-right: 0.5rem;
-        }
-        
-        .flex-shrink-0 {
-            flex-shrink: 0;
-        }
-        
-        .text-purple-400 {
-            color: #a78bfa;
-        }
-        
-        .mt-16 {
-            margin-top: 4rem;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .mt-4 {
-            margin-top: 1rem;
-        }
-        
-        .py-20 {
-            padding-top: 5rem;
-            padding-bottom: 5rem;
-        }
-        
-        .bg-black {
-            background-color: #000000;
-        }
-        
-        .max-w-6xl {
-            max-width: 72rem;
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .mb-16 {
-            margin-bottom: 4rem;
-        }
-        
-        .text-3xl {
-            font-size: 1.875rem;
-            line-height: 2.25rem;
-        }
-        
-        .md\:text-4xl {
-            font-size: 2.25rem;
-            line-height: 2.5rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .max-w-2xl {
-            max-width: 42rem;
-        }
-        
-        .mt-4 {
-            margin-top: 1rem;
-        }
-        
-        .w-24 {
-            width: 6rem;
-        }
-        
-        .h-1 {
-            height: 0.25rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .grid {
-            display: grid;
-        }
-        
-        .md\:grid-cols-3 {
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-        }
-        
-        .gap-8 {
-            gap: 2rem;
-        }
-        
-        .bg-gray-900\/50 {
-            background-color: rgba(23, 23, 31, 0.5);
-        }
-        
-        .rounded-xl {
-            border-radius: 0.75rem;
-        }
-        
-        .p-6 {
-            padding: 1.5rem;
-        }
-        
-        .border {
-            border-width: 1px;
-        }
-        
-        .border-purple-900\/30 {
-            border-color: rgba(88, 28, 135, 0.3);
-        }
-        
-        .hover\:border-purple-500\/50:hover {
-            border-color: rgba(139, 92, 246, 0.5);
-        }
-        
-        .transition-colors {
-            transition: color 0.2s ease;
-        }
-        
-        .relative {
-            position: relative;
-        }
-        
-        .absolute {
-            position: absolute;
-        }
-        
-        .-top-4 {
-            top: -1rem;
-        }
-        
-        .left-6 {
-            left: 1.5rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .text-white {
-            color: white;
-        }
-        
-        .px-3 {
-            padding-left: 0.75rem;
-            padding-right: 0.75rem;
-        }
-        
-        .py-1 {
-            padding-top: 0.25rem;
-            padding-bottom: 0.25rem;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .text-sm {
-            font-size: 0.875rem;
-            line-height: 1.25rem;
-        }
-        
-        .font-medium {
-            font-weight: 500;
-        }
-        
-        .pt-6 {
-            padding-top: 1.5rem;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .text-yellow-400 {
-            color: #facc15;
-        }
-        
-        .fill-current {
-            fill: currentColor;
-        }
-        
-        .text-gray-300 {
-            color: #d1d5db;
-        }
-        
-        .italic {
-            font-style: italic;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .mr-3 {
-            margin-right: 0.75rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #8b5cf6, #ec4899);
-        }
-        
-        .w-10 {
-            width: 2.5rem;
-        }
-        
-        .h-10 {
-            height: 2.5rem;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .text-white {
-            color: white;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mr-3 {
-            margin-right: 0.75rem;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .text-sm {
-            font-size: 0.875rem;
-            line-height: 1.25rem;
-        }
-        
-        .mt-16 {
-            margin-top: 4rem;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .text-2xl {
-            font-size: 1.5rem;
-            line-height: 2rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-4 {
-            margin-bottom: 1rem;
-        }
-        
-        .text-purple-400 {
-            color: #a78bfa;
-        }
-        
-        .underline {
-            text-decoration: underline;
-        }
-        
-        .decoration-pink-500 {
-            text-decoration-color: #f472b6;
-        }
-        
-        .py-20 {
-            padding-top: 5rem;
-            padding-bottom: 5rem;
-        }
-        
-        .bg-gradient-to-r {
-            background: linear-gradient(to right, #2b114a, #4c1d49);
-        }
-        
-        .max-w-4xl {
-            max-width: 56rem;
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .text-4xl {
-            font-size: 2.25rem;
-            line-height: 2.5rem;
-        }
-        
-        .md\:text-5xl {
-            font-size: 3rem;
-            line-height: 1;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .mb-6 {
-            margin-bottom: 1.5rem;
-        }
-        
-        .text-xl {
-            font-size: 1.25rem;
-            line-height: 1.75rem;
-        }
-        
-        .text-purple-100 {
-            color: #faf5ff;
-        }
-        
-        .mb-10 {
-            margin-bottom: 2.5rem;
-        }
-        
-        .max-w-2xl {
-            max-width: 42rem;
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .bg-black\/30 {
-            background-color: rgba(0, 0, 0, 0.3);
-        }
-        
-        .backdrop-blur-sm {
-            backdrop-filter: blur(8px);
-        }
-        
-        .rounded-2xl {
-            border-radius: 1rem;
-        }
-        
-        .p-8 {
-            padding: 2rem;
-        }
-        
-        .border {
-            border-width: 1px;
-        }
-        
-        .border-white\/10 {
-            border-color: rgba(255, 255, 255, 0.1);
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .flex-col {
-            flex-direction: column;
-        }
-        
-        .sm\:flex-row {
-            flex-direction: row;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .justify-center {
-            justify-content: center;
-        }
-        
-        .gap-4 {
-            gap: 1rem;
-        }
-        
-        .mb-6 {
-            margin-bottom: 1.5rem;
-        }
-        
-        .text-3xl {
-            font-size: 1.875rem;
-            line-height: 2.25rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .text-gray-300 {
-            color: #d1d5db;
-        }
-        
-        .text-left {
-            text-align: left;
-        }
-        
-        .text-gray-200 {
-            color: #e5e7eb;
-        }
-        
-        .mb-8 {
-            margin-bottom: 2rem;
-        }
-        
-        .space-y-2 > * + * {
-            margin-top: 0.5rem;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .mt-1 {
-            margin-top: 0.25rem;
-        }
-        
-        .mr-2 {
-            margin-right: 0.5rem;
-        }
-        
-        .flex-shrink-0 {
-            flex-shrink: 0;
-        }
-        
-        .text-yellow-300 {
-            color: #fde047;
-        }
-        
-        .inline-flex {
-            display: inline-flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .bg-white {
-            background-color: white;
-        }
-        
-        .text-purple-700 {
-            color: #6d28d9;
-        }
-        
-        .hover\:bg-gray-200:hover {
-            background-color: #e5e7eb;
-        }
-        
-        .text-lg {
-            font-size: 1.125rem;
-            line-height: 1.75rem;
-        }
-        
-        .px-10 {
-            padding-left: 2.5rem;
-            padding-right: 2.5rem;
-        }
-        
-        .py-4 {
-            padding-top: 1rem;
-            padding-bottom: 1rem;
-        }
-        
-        .rounded-full {
-            border-radius: 9999px;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .transition-colors {
-            transition: color 0.2s ease;
-        }
-        
-        .transform {
-            transform: translate(0, 0);
-        }
-        
-        .hover\:scale-105:hover {
-            transform: scale(1.05);
-        }
-        
-        .mr-2 {
-            margin-right: 0.5rem;
-        }
-        
-        .h-5 {
-            height: 1.25rem;
-        }
-        
-        .w-5 {
-            width: 1.25rem;
-        }
-        
-        .text-purple-200 {
-            color: #ddd6fe;
-        }
-        
-        .mt-4 {
-            margin-top: 1rem;
-        }
-        
-        .text-sm {
-            font-size: 0.875rem;
-            line-height: 1.25rem;
-        }
-        
-        .py-12 {
-            padding-top: 3rem;
-            padding-bottom: 3rem;
-        }
-        
-        .bg-black {
-            background-color: #000000;
-        }
-        
-        .border-t {
-            border-top: 1px solid;
-        }
-        
-        .border-purple-900\/30 {
-            border-color: rgba(88, 28, 135, 0.3);
-        }
-        
-        .max-w-6xl {
-            max-width: 72rem;
-        }
-        
-        .mx-auto {
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .flex-col {
-            flex-direction: column;
-        }
-        
-        .md\:flex-row {
-            flex-direction: row;
-        }
-        
-        .justify-between {
-            justify-content: space-between;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .mb-6 {
-            margin-bottom: 1.5rem;
-        }
-        
-        .md\:mb-0 {
-            margin-bottom: 0;
-        }
-        
-        .flex {
-            display: flex;
-        }
-        
-        .items-center {
-            align-items: center;
-        }
-        
-        .mr-2 {
-            margin-right: 0.5rem;
-        }
-        
-        .text-xl {
-            font-size: 1.25rem;
-            line-height: 1.75rem;
-        }
-        
-        .font-bold {
-            font-weight: 700;
-        }
-        
-        .text-gradient {
-            background: linear-gradient(to right, #a78bfa, #f472b6);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
-        
-        .space-x-6 > * + * {
-            margin-left: 1.5rem;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .hover\:text-purple-400:hover {
-            color: #a78bfa;
-        }
-        
-        .transition-colors {
-            transition: color 0.2s ease;
-        }
-        
-        .h-6 {
-            height: 1.5rem;
-        }
-        
-        .w-6 {
-            width: 1.5rem;
-        }
-        
-        .text-center {
-            text-align: center;
-        }
-        
-        .md\:text-right {
-            text-align: right;
-        }
-        
-        .text-gray-400 {
-            color: #9ca3af;
-        }
-        
-        .mt-1 {
-            margin-top: 0.25rem;
-        }
-        
-        .text-gray-500 {
-            color: #6b7280;
-        }
-        
-        .text-sm {
-            font-size: 0.875rem;
-            line-height: 1.25rem;
-        }
-        
-        @keyframes blob {
-            0% { transform: translate(0, 0) scale(1); }
-            33% { transform: translate(30px, -50px) scale(1.1); }
-            66% { transform: translate(-20px, 20px) scale(0.9); }
-            100% { transform: translate(0, 0) scale(1); }
+            margin-bottom: 20px;
+            padding: 10px;
+            background: linear-gradient(to right, #ff99cc, #99ccff);
+            border-radius: 15px;
+        }
+        
+        .profile-pic {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 15px;
+            border: 3px solid #ffff00;
+            animation: bounce 2s infinite;
         }
         
         @keyframes bounce {
-            0%, 20%, 50%, 80%, 100% {
-                transform: translateY(0);
-            }
-            40% {
-                transform: translateY(-10px);
-            }
-            60% {
-                transform: translateY(-5px);
-            }
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
         }
         
-        .hidden {
-            display: none;
+        .username {
+            font-family: 'Indie Flower', cursive;
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff3399;
+            text-shadow: 2px 2px 4px #ffcc00;
         }
         
-        .md\:hidden {
-            display: none;
+        .verified {
+            color: #00ccff;
+            font-size: 24px;
+            animation: pulse 1s infinite;
         }
         
-        .md\:block {
-            display: block;
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
         }
         
-        @media (min-width: 768px) {
-            .md\:hidden {
-                display: none;
-            }
-            .md\:block {
-                display: block;
-            }
+        .post-content {
+            background: #fff0f5;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            position: relative;
         }
         
-        @media (max-width: 767px) {
-            .hidden\:md {
-                display: none;
-            }
-            .mobile-menu {
-                display: none;
-                position: fixed;
-                top: 4rem;
-                left: 0;
-                right: 0;
-                background: rgba(0, 0, 0, 0.95);
-                flex-direction: column;
-                padding: 1rem;
-                border-bottom: 1px solid rgba(139, 92, 246, 0.3);
-                z-index: 40;
-            }
-            .mobile-menu.active {
-                display: flex;
-            }
-            .mobile-menu a {
-                display: block;
-                padding: 0.75rem 1rem;
-                text-align: left;
-                width: 100%;
-            }
+        .post-text {
+            font-size: 22px;
+            color: #ff3366;
+            line-height: 1.5;
+            text-align: center;
+            font-weight: bold;
+            text-shadow: 3px 3px 0px #ffcc00, -1px -1px 0 #ffcc00, 1px -1px 0 #ffcc00, -1px 1px 0 #ffcc00, 1px 1px 0 #ffcc00;
+        }
+        
+        .emoji-container {
+            display: flex;
+            justify-content: center;
+            margin: 15px 0;
+            font-size: 30px;
+            animation: shake 0.5s infinite;
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+        
+        .post-image {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 5px solid #33cc33;
+            margin: 15px 0;
+            box-shadow: 0 0 20px #ff00ff;
+            animation: glow 1.5s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff00ff; }
+            to { box-shadow: 0 0 30px #ff00ff, 0 0 50px #ff00ff; }
+        }
+        
+        .interaction-bar {
+            display: flex;
+            justify-content: space-around;
+            padding: 15px;
+            background: linear-gradient(to right, #ffcc00, #ff66cc);
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .interaction-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .interaction-btn:hover {
+            transform: scale(1.2);
+        }
+        
+        .count {
+            font-size: 16px;
+            color: #ff3366;
+            font-weight: bold;
+        }
+        
+        .comments-section {
+            margin-top: 20px;
+            background: #f0f8ff;
+            border-radius: 15px;
+            padding: 15px;
+        }
+        
+        .comment {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border-left: 5px solid #ff69b4;
+            position: relative;
+            animation: fadeIn 1s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .comment-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        
+        .comment-username {
+            font-weight: bold;
+            color: #ff6699;
+            margin-right: 10px;
+        }
+        
+        .comment-text {
+            color: #cc3366;
+            font-size: 16px;
+        }
+        
+        .add-comment {
+            display: flex;
+            margin-top: 15px;
+        }
+        
+        .comment-input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 25px;
+            border: 3px solid #ff99cc;
+            font-family: 'Comic Neue', cursive;
+            font-size: 16px;
+            background: #fff0f5;
+        }
+        
+        .comment-btn {
+            background: linear-gradient(to right, #ff3399, #cc33ff);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 10px 20px;
+            margin-left: 10px;
+            font-family: 'Indie Flower', cursive;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 51, 153, 0.4);
+            animation: buttonPulse 2s infinite;
+        }
+        
+        @keyframes buttonPulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 51, 153, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 51, 153, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 51, 153, 0); }
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, #ff69b4, #9370db);
+            border-radius: 10px;
+            border: 3px solid #f1f1f1;
+        }
+        
+        .floating-emoji {
+            position: absolute;
+            font-size: 24px;
+            animation: float 5s linear infinite;
+            z-index: 10;
+            opacity: 0.7;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-20vh) rotate(360deg); opacity: 0; }
+        }
+        
+        /* Editable section styling */
+        .editable {
+            min-height: 100px;
+            padding: 15px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.7);
+            margin: 10px 0;
+            border: 2px dashed #ff69b4;
+            transition: all 0.3s;
+        }
+        
+        .editable:focus {
+            outline: none;
+            background: white;
+            box-shadow: 0 0 20px #ff69b4;
+            border: 2px solid #ff69b4;
+        }
+        
+        .controls {
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .save-btn {
+            background: linear-gradient(to right, #ffcc00, #ff6600);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 15px 30px;
+            font-family: 'Indie Flower', cursive;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(255, 102, 0, 0.4);
+            animation: rainbowText 5s linear infinite;
+        }
+        
+        @keyframes rainbowText {
+            0% { color: #ff0000; }
+            16% { color: #ff7f00; }
+            33% { color: #ffff00; }
+            50% { color: #00ff00; }
+            66% { color: #0000ff; }
+            83% { color: #4b0082; }
+            100% { color: #9400d3; }
+        }
+        
+        .reset-btn {
+            background: linear-gradient(to right, #ff3333, #cc0000);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 15px 30px;
+            font-family: 'Indie Flower', cursive;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(204, 0, 0, 0.4);
+        }
+        
+        /* Custom cursor */
+        * {
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><text y="20" font-size="24">💖</text></svg>'), auto;
         }
     </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="w-full bg-black/80 backdrop-blur-sm z-50 border-b border-purple-900/50">
-        <div class="container">
-            <div class="flex items-center justify-between h-16">
-                <div class="flex items-center">
-                    <div class="flex-shrink-0 flex items-center">
-                        <svg class="h-8 w-8 text-purple-400 mr-2" data-lucide="sparkles"></svg>
-                        <span class="text-xl font-bold text-gradient">LunaRose</span>
-                    </div>
-                </div>
-                <div class="hidden md:flex items-baseline space-x-8">
-                    <a href="#about" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
-                    <a href="#content" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Content</a>
-                    <a href="#testimonials" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Reviews</a>
-                    <a href="https://onlyfans.com/lunawild" target="_blank" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-4 py-2 rounded-full font-medium transition-all transform hover:scale-105 shadow-lg shadow-purple-500/20">Subscribe Now</a>
-                </div>
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-button" class="text-gray-300 hover:text-white">
-                        <svg class="h-6 w-6" data-lucide="menu"></svg>
-                    </button>
-                </div>
+    <div class="post-container">
+        <div class="user-header">
+            <img src="https://i.imgur.com/JiV17cD.png" alt="Profile" class="profile-pic" id="profilePic">
+            <div>
+                <div class="username" contenteditable="true" id="username">CringeyMcCringeFace</div>
+                <div class="verified">✓ VERIFIED CRINGE LORD</div>
             </div>
-        </div>
-        <div class="mobile-menu" id="mobile-menu">
-            <a href="#about" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
-            <a href="#content" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Content</a>
-            <a href="#testimonials" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Reviews</a>
-            <a href="https://onlyfans.com/lunawild" target="_blank" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-4 py-2 rounded-full font-medium transition-all transform hover:scale-105 mt-2">Subscribe Now</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="h-screen flex flex-col items-center justify-center text-center px-4 relative overflow-hidden">
-        <div class="absolute inset-0 z-0">
-            <div class="absolute inset-0 bg-gradient-to-br from-purple-900/20 to-pink-900/20"></div>
-            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-            <div class="absolute top-1/3 right-1/4 w-64 h-64 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
-            <div class="absolute bottom-1/4 left-1/2 w-64 h-64 bg-rose-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
         </div>
         
-        <div class="z-10 max-w-4xl mx-auto">
-            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">
-                <span class="text-gradient">Luna Rose</span>
-            </h1>
-            <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto">Exclusive content, personalized experiences, and unforgettable moments. Join my private community for premium content you won't find anywhere else.</p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12">
-                <a href="https://onlyfans.com/lunawild" target="_blank" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white text-lg px-8 py-4 rounded-full font-bold transition-all transform hover:scale-105 shadow-2xl shadow-purple-500/30 inline-flex items-center">
-                    <svg class="mr-2 h-5 w-5" data-lucide="heart"></svg> Subscribe Now - $9.99/month
-                </a>
-                <a href="#content" class="bg-white/10 hover:bg-white/20 text-white text-lg px-8 py-4 rounded-full font-medium transition-colors border border-white/20 backdrop-blur-sm">
-                    Explore Content
-                </a>
+        <div class="post-content">
+            <div class="post-text editable" id="postText">JUST DROPPED MY 17TH ALBUM "TEARS ON MY HOODIE" 🎵😭</div>
+            <div class="emoji-container" id="emojiContainer">
+                💖✨🦄🌈💫
             </div>
-            <div class="flex flex-col items-center">
-                <p class="text-gray-400 mb-2">Join 12,500+ satisfied subscribers</p>
-                <div class="flex">
-                    <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                    <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                    <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                    <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                    <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                </div>
+            <img src="https://i.imgur.com/6tJSU8v.jpg" alt="Post" class="post-image" id="postImage">
+        </div>
+        
+        <div class="interaction-bar">
+            <div class="interaction-btn" onclick="likePost()">
+                <span>❤️</span>
+                <span class="count" id="likeCount">12.7K</span>
+            </div>
+            <div class="interaction-btn" onclick="commentPost()">
+                <span>💬</span>
+                <span class="count" id="commentCount">892</span>
+            </div>
+            <div class="interaction-btn" onclick="sharePost()">
+                <span>🚀</span>
+                <span class="count" id="shareCount">4.2K</span>
+            </div>
+            <div class="interaction-btn" onclick="savePost()">
+                <span>⭐</span>
+                <span class="count" id="saveCount">1.1K</span>
             </div>
         </div>
-        <a href="#about" class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <svg class="h-8 w-8 text-purple-400" data-lucide="chevron-down"></svg>
-        </a>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-20 px-4 bg-black">
-        <div class="container">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">About <span class="text-gradient">Luna Rose</span></h2>
-                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto rounded-full"></div>
+        
+        <div class="comments-section">
+            <h3 style="color: #ff3366; text-align: center;">🔥 HOT COMMENTS 🔥</h3>
+            <div class="comment">
+                <div class="comment-header">
+                    <span class="comment-username">@Fan4Life</span>
+                    <span>👑 ULTIMATE FAN</span>
+                </div>
+                <div class="comment-text editable" id="comment1">THIS IS THE GREATEST THING TO EVER EXIST ON THIS PLANET!!! I'M CRYING RAINBOW TEARS 🌈😭</div>
+            </div>
+            <div class="comment">
+                <div class="comment-header">
+                    <span class="comment-username">@HaterBeGone</span>
+                    <span>😎 HATER CONVERTED</span>
+                </div>
+                <div class="comment-text editable" id="comment2">I thought I would hate this but I've listened 87 times in a row!!! SEND HELP... OR MORE MUSIC!!!</div>
+            </div>
+            <div class="comment">
+                <div class="comment-header">
+                    <span class="comment-username">@MomApproved</span>
+                    <span>👩‍👧 MOM & DAUGHTER DUO</span>
+                </div>
+                <div class="comment-text editable" id="comment3">MY DAUGHTER AND I DANCE TO THIS EVERY MORNING BEFORE SCHOOL!! EVEN THE DOG JOINS IN!! 🐶💃</div>
             </div>
             
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="relative">
-                    <div class="relative rounded-2xl overflow-hidden shadow-2xl shadow-purple-500/10 border border-purple-900/30">
-                        <div class="aspect-w-9 aspect-h-16">
-                            <div class="w-full h-full bg-gradient-to-br from-purple-800 to-pink-900 flex items-center justify-center">
-                                <span class="text-2xl font-bold text-white/70">Exclusive Content Preview</span>
-                            </div>
-                        </div>
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
-                        <div class="absolute bottom-4 left-4 right-4 text-white">
-                            <h3 class="text-xl font-bold mb-1">Premium Experience</h3>
-                            <p class="text-purple-200 text-sm">Daily exclusive content • Custom requests • Live streams</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div>
-                    <p class="text-gray-300 mb-6 text-lg leading-relaxed">
-                        Hey beautiful! I'm Luna, a passionate content creator dedicated to bringing you the most authentic and captivating experiences. With over 3 years of creating premium content, I've built a community where everyone feels special and valued.
-                    </p>
-                    <p class="text-gray-300 mb-6 text-lg leading-relaxed">
-                        What sets me apart? I take the time to truly connect with each subscriber. Whether it's personalized content, thoughtful responses, or special surprises, I make sure you feel like the most important person in the room.
-                    </p>
-                    <div class="grid grid-cols-2 gap-4 mt-8">
-                        <div class="bg-gray-900/50 p-5 rounded-xl border border-purple-900/30">
-                            <div class="text-3xl font-bold text-purple-400 mb-2">5K+</div>
-                            <p class="text-gray-400">Happy Subscribers</p>
-                        </div>
-                        <div class="bg-gray-900/50 p-5 rounded-xl border border-purple-900/30">
-                            <div class="text-3xl font-bold text-pink-400 mb-2">300+</div>
-                            <p class="text-gray-400">Exclusive Posts</p>
-                        </div>
-                        <div class="bg-gray-900/50 p-5 rounded-xl border border-purple-900/30">
-                            <div class="text-3xl font-bold text-purple-400 mb-2">24/7</div>
-                            <p class="text-gray-400">Personal Attention</p>
-                        </div>
-                        <div class="bg-gray-900/50 p-5 rounded-xl border border-purple-900/30">
-                            <div class="text-3xl font-bold text-pink-400 mb-2">100%</div>
-                            <p class="text-gray-400">Satisfaction Guaranteed</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="add-comment">
+                <input type="text" class="comment-input" placeholder="Add your cringe comment..." id="newComment">
+                <button class="comment-btn" onclick="addComment()">POST! ✨</button>
             </div>
         </div>
-    </section>
-
-    <!-- Content Section -->
-    <section id="content" class="py-20 px-4 bg-gradient-to-b from-black to-gray-900">
-        <div class="container">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">What You'll <span class="text-gradient">Get</span></h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">Premium content designed exclusively for my subscribers</p>
-                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto rounded-full mt-4"></div>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-gray-900/50 rounded-xl overflow-hidden border border-purple-900/30 hover:border-purple-500/50 transition-all transform hover:-translate-y-1">
-                    <div class="h-48 bg-gradient-to-br from-purple-800 to-indigo-900 flex items-center justify-center">
-                        <svg class="h-12 w-12 text-pink-400" data-lucide="heart"></svg>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3">Exclusive Photos & Videos</h3>
-                        <p class="text-gray-400 mb-4">Daily high-quality content you won't find anywhere else. Behind-the-scenes, special themed shoots, and more.</p>
-                        <ul class="space-y-2">
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Daily photo sets</span>
-                            </li>
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Weekly premium videos</span>
-                            </li>
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Behind-the-scenes content</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="bg-gray-900/50 rounded-xl overflow-hidden border border-purple-900/30 hover:border-purple-500/50 transition-all transform hover:-translate-y-1">
-                    <div class="h-48 bg-gradient-to-br from-pink-800 to-purple-900 flex items-center justify-center">
-                        <svg class="h-12 w-12 text-yellow-300" data-lucide="sparkles"></svg>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3">Personalized Experiences</h3>
-                        <p class="text-gray-400 mb-4">Special content made just for you. Your fantasies become reality.</p>
-                        <ul class="space-y-2">
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Custom content requests</span>
-                            </li>
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Personalized videos</span>
-                            </li>
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Special birthday surprises</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="bg-gray-900/50 rounded-xl overflow-hidden border border-purple-900/30 hover:border-purple-500/50 transition-all transform hover:-translate-y-1">
-                    <div class="h-48 bg-gradient-to-br from-rose-800 to-pink-900 flex items-center justify-center">
-                        <svg class="h-12 w-12 text-yellow-300" data-lucide="star"></svg>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3">VIP Access & Perks</h3>
-                        <p class="text-gray-400 mb-4">Exclusive benefits that make you feel truly special.</p>
-                        <ul class="space-y-2">
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>24/7 direct messaging</span>
-                            </li>
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Weekly live streams</span>
-                            </li>
-                            <li class="flex items-start">
-                                <svg class="h-5 w-5 text-purple-400 mt-1 mr-2 flex-shrink-0" data-lucide="sparkles"></svg>
-                                <span>Exclusive subscriber discounts</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="mt-16 text-center">
-                <a href="https://onlyfans.com/lunawild" target="_blank" class="inline-flex items-center bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white text-lg px-10 py-4 rounded-full font-bold transition-all transform hover:scale-105 shadow-2xl shadow-purple-500/30">
-                    Join Now for $9.99/month <svg class="ml-2 h-5 w-5" data-lucide="heart"></svg>
-                </a>
-                <p class="text-gray-400 mt-4">First 100 subscribers this week get 20% off their first month!</p>
-            </div>
+        
+        <div class="controls">
+            <button class="save-btn" onclick="takeScreenshot()">✨ CREATE SCREENSHOT ✨</button>
+            <button class="reset-btn" onclick="resetToDefault()">RESET TO DEFAULT CRINGE</button>
         </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section id="testimonials" class="py-20 px-4 bg-black">
-        <div class="container">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">What Subscribers <span class="text-gradient">Say</span></h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">Don't just take my word for it - hear from my amazing community</p>
-                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto rounded-full mt-4"></div>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-gray-900/50 rounded-xl p-6 border border-purple-900/30 hover:border-purple-500/50 transition-colors relative">
-                    <div class="absolute -top-4 left-6 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-3 py-1 rounded-full text-sm font-medium">
-                        Verified Subscriber
-                    </div>
-                    <div class="pt-6">
-                        <div class="flex mb-4">
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                        </div>
-                        <p class="text-gray-300 italic mb-4">"The exclusive content here is absolutely worth every penny. The personal interactions make you feel truly special!"</p>
-                        <div class="flex items-center">
-                            <div class="bg-gradient-to-r from-purple-600 to-pink-600 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold mr-3">
-                                A
-                            </div>
-                            <div>
-                                <h4 class="font-bold">Alex M.</h4>
-                                <p class="text-gray-400 text-sm">Subscribed for 8 months</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="bg-gray-900/50 rounded-xl p-6 border border-purple-900/30 hover:border-purple-500/50 transition-colors relative">
-                    <div class="absolute -top-4 left-6 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-3 py-1 rounded-full text-sm font-medium">
-                        Verified Subscriber
-                    </div>
-                    <div class="pt-6">
-                        <div class="flex mb-4">
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                        </div>
-                        <p class="text-gray-300 italic mb-4">"Best decision I've ever made! The quality of content and the creator's dedication is unmatched in this space."</p>
-                        <div class="flex items-center">
-                            <div class="bg-gradient-to-r from-purple-600 to-pink-600 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold mr-3">
-                                T
-                            </div>
-                            <div>
-                                <h4 class="font-bold">Taylor R.</h4>
-                                <p class="text-gray-400 text-sm">Subscribed for 8 months</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="bg-gray-900/50 rounded-xl p-6 border border-purple-900/30 hover:border-purple-500/50 transition-colors relative">
-                    <div class="absolute -top-4 left-6 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-3 py-1 rounded-full text-sm font-medium">
-                        Verified Subscriber
-                    </div>
-                    <div class="pt-6">
-                        <div class="flex mb-4">
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                            <svg class="h-5 w-5 text-yellow-400 fill-current" data-lucide="star"></svg>
-                        </div>
-                        <p class="text-gray-300 italic mb-4">"The custom content requests are handled so professionally. Always exceeds my expectations!"</p>
-                        <div class="flex items-center">
-                            <div class="bg-gradient-to-r from-purple-600 to-pink-600 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold mr-3">
-                                J
-                            </div>
-                            <div>
-                                <h4 class="font-bold">Jordan K.</h4>
-                                <p class="text-gray-400 text-sm">Subscribed for 8 months</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="mt-16 text-center">
-                <p class="text-2xl font-bold mb-4">Join our <span class="text-purple-400">thriving community</span> today!</p>
-                <a href="https://onlyfans.com/lunawild" target="_blank" class="inline-flex items-center bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white text-lg px-10 py-4 rounded-full font-bold transition-all transform hover:scale-105">
-                    Subscribe Now <svg class="ml-2 h-5 w-5 rotate-180" data-lucide="chevron-down"></svg>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="py-20 px-4 bg-gradient-to-r from-purple-900 to-pink-900">
-        <div class="container">
-            <div class="text-center">
-                <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Experience <span class="underline decoration-pink-500">Something Special</span>?</h2>
-                <p class="text-xl text-purple-100 mb-10 max-w-2xl mx-auto">Join thousands of satisfied subscribers who've transformed their evenings with exclusive, premium content.</p>
-                
-                <div class="bg-black/30 backdrop-blur-sm rounded-2xl p-8 border border-white/10 max-w-2xl mx-auto">
-                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
-                        <div class="text-3xl font-bold">Only $9.99</div>
-                        <div class="text-gray-300">per month • Cancel anytime</div>
-                    </div>
-                    
-                    <ul class="text-left text-gray-200 mb-8 space-y-2">
-                        <li class="flex items-center">
-                            <svg class="h-5 w-5 text-yellow-300 mr-2" data-lucide="sparkles"></svg>
-                            <span>Daily exclusive photos and videos</span>
-                        </li>
-                        <li class="flex items-center">
-                            <svg class="h-5 w-5 text-yellow-300 mr-2" data-lucide="sparkles"></svg>
-                            <span>Personalized content requests</span>
-                        </li>
-                        <li class="flex items-center">
-                            <svg class="h-5 w-5 text-yellow-300 mr-2" data-lucide="sparkles"></svg>
-                            <span>24/7 direct messaging access</span>
-                        </li>
-                        <li class="flex items-center">
-                            <svg class="h-5 w-5 text-yellow-300 mr-2" data-lucide="sparkles"></svg>
-                            <span>Weekly live streams and Q&As</span>
-                        </li>
-                    </ul>
-                    
-                    <a href="https://onlyfans.com/lunawild" target="_blank" class="inline-flex items-center bg-white text-purple-700 hover:bg-gray-200 text-lg px-10 py-4 rounded-full font-bold transition-colors transform hover:scale-105">
-                        <svg class="mr-2 h-5 w-5" data-lucide="heart"></svg> Join My Exclusive Community
-                    </a>
-                    <p class="text-purple-200 mt-4 text-sm">100% satisfaction guarantee • Secure payment • Private experience</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-12 px-4 bg-black border-t border-purple-900/30">
-        <div class="container">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="flex items-center mb-6 md:mb-0">
-                    <svg class="h-6 w-6 text-purple-400 mr-2" data-lucide="sparkles"></svg>
-                    <span class="text-xl font-bold text-gradient">LunaRose</span>
-                </div>
-                
-                <div class="flex space-x-6 mb-6 md:mb-0">
-                    <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors">
-                        <svg class="h-6 w-6" data-lucide="instagram"></svg>
-                    </a>
-                    <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors">
-                        <svg class="h-6 w-6" data-lucide="twitter"></svg>
-                    </a>
-                    <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors">
-                        <svg class="h-6 w-6" data-lucide="facebook"></svg>
-                    </a>
-                </div>
-                
-                <div class="text-center md:text-right">
-                    <p class="text-gray-400">© <span id="current-year"></span> LunaRose. All rights reserved.</p>
-                    <p class="text-gray-500 mt-1 text-sm">This is a fan-created landing page. All content is exclusive to OnlyFans.</p>
-                </div>
-            </div>
-        </div>
-    </footer>
+    </div>
 
     <script>
-        // Initialize Lucide icons
-        lucide.createIcons();
-        
-        // Set current year in footer
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-        
-        // Mobile menu toggle
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('active');
-        });
-        
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-                
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
+        // Create floating emojis
+        function createFloatingEmoji() {
+            const emojis = ['💖', '✨', '🦄', '🌈', '💫', '🌟', '💕', '😍', '😂', '🔥', '💯', '🎉'];
+            const container = document.querySelector('.post-container');
+            
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    const emoji = document.createElement('div');
+                    emoji.className = 'floating-emoji';
+                    emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                    emoji.style.left = Math.random() * 100 + '%';
+                    emoji.style.animationDuration = (3 + Math.random() * 5) + 's';
+                    container.appendChild(emoji);
                     
-                    // Close mobile menu if open
-                    mobileMenu.classList.remove('active');
-                }
-            });
-        });
+                    setTimeout(() => {
+                        emoji.remove();
+                    }, 5000);
+                }, i * 1000);
+            }
+        }
         
-        // Close mobile menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!mobileMenu.contains(e.target) && !mobileMenuButton.contains(e.target)) {
-                mobileMenu.classList.remove('active');
+        // Run floating emojis periodically
+        setInterval(createFloatingEmoji, 3000);
+        
+        // Interaction counters
+        function likePost() {
+            const likeCount = document.getElementById('likeCount');
+            likeCount.textContent = (parseInt(likeCount.textContent) + Math.floor(Math.random() * 100 + 1)) + 'K';
+            createHeartAnimation();
+        }
+        
+        function createHeartAnimation() {
+            const postContent = document.querySelector('.post-content');
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'absolute';
+            heart.style.fontSize = '40px';
+            heart.style.color = '#ff3366';
+            heart.style.animation = 'float 1s linear forwards';
+            heart.style.left = '50%';
+            heart.style.top = '50%';
+            postContent.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 1000);
+        }
+        
+        function commentPost() {
+            const commentCount = document.getElementById('commentCount');
+            commentCount.textContent = parseInt(commentCount.textContent) + Math.floor(Math.random() * 50 + 1);
+        }
+        
+        function sharePost() {
+            const shareCount = document.getElementById('shareCount');
+            shareCount.textContent = (parseFloat(shareCount.textContent) + Math.random() * 0.5).toFixed(1) + 'K';
+            alert('YOU JUST SENT THIS CRINGE TO EVERYONE YOU KNOW!!! 💖');
+        }
+        
+        function savePost() {
+            const saveCount = document.getElementById('saveCount');
+            saveCount.textContent = (parseFloat(saveCount.textContent) + Math.random() * 0.3).toFixed(1) + 'K';
+            alert('CRINGE SAVED FOR ETERNITY! ✨');
+        }
+        
+        // Add comment functionality
+        function addComment() {
+            const newCommentText = document.getElementById('newComment').value;
+            if (newCommentText.trim() === '') return;
+            
+            const commentsSection = document.querySelector('.comments-section');
+            const newCommentDiv = document.createElement('div');
+            newCommentDiv.className = 'comment';
+            
+            const randomUsernames = ['@CringeLover', '@EmojiMaster', '@TrendSetter', '@ViralQueen', '@SlayKing'];
+            const randomUsername = randomUsernames[Math.floor(Math.random() * randomUsernames.length)];
+            const randomBadge = getRandomBadge();
+            
+            newCommentDiv.innerHTML = `
+                <div class="comment-header">
+                    <span class="comment-username">${randomUsername}</span>
+                    <span>${randomBadge}</span>
+                </div>
+                <div class="comment-text editable">${newCommentText}</div>
+            `;
+            
+            // Insert before the add comment section
+            commentsSection.insertBefore(newCommentDiv, commentsSection.lastElementChild);
+            
+            document.getElementById('newComment').value = '';
+            
+            // Update comment count
+            const commentCount = document.getElementById('commentCount');
+            commentCount.textContent = parseInt(commentCount.textContent) + 1;
+        }
+        
+        function getRandomBadge() {
+            const badges = ['👑 CRINGE ROYALTY', '🌟 RISING STAR', '🔥 TRENDING NOW', '💎 DIAMOND COMMENT', '🦄 UNICORN STATUS'];
+            return badges[Math.floor(Math.random() * badges.length)];
+        }
+        
+        // Take screenshot functionality (simulated)
+        function takeScreenshot() {
+            alert('✨ PRETEND SCREENSHOT TAKEN! ✨\n\nIn a real implementation, this would capture your cringe masterpiece!\n\nJust use your system screenshot tool (Print Screen/Command+Shift+4) to capture this abomination for social media! 💖');
+            
+            // Create a flashy animation to simulate screenshot
+            document.body.style.animation = 'rainbow 0.5s infinite';
+            setTimeout(() => {
+                document.body.style.animation = 'rainbow 5s infinite';
+            }, 2000);
+        }
+        
+        // Reset to default
+        function resetToDefault() {
+            if (confirm('Are you sure you want to reset to maximum cringe?')) {
+                document.getElementById('username').textContent = 'CringeyMcCringeFace';
+                document.getElementById('postText').textContent = 'JUST DROPPED MY 17TH ALBUM "TEARS ON MY HOODIE" 🎵😭';
+                document.getElementById('emojiContainer').textContent = '💖✨🦄🌈💫';
+                document.getElementById('profilePic').src = 'https://i.imgur.com/JiV17cD.png';
+                document.getElementById('postImage').src = 'https://i.imgur.com/6tJSU8v.jpg';
+                document.getElementById('likeCount').textContent = '12.7K';
+                document.getElementById('commentCount').textContent = '892';
+                document.getElementById('shareCount').textContent = '4.2K';
+                document.getElementById('saveCount').textContent = '1.1K';
+                document.getElementById('comment1').textContent = 'THIS IS THE GREATEST THING TO EVER EXIST ON THIS PLANET!!! I\'M CRYING RAINBOW TEARS 🌈😭';
+                document.getElementById('comment2').textContent = 'I thought I would hate this but I\'ve listened 87 times in a row!!! SEND HELP... OR MORE MUSIC!!!';
+                document.getElementById('comment3').textContent = 'MY DAUGHTER AND I DANCE TO THIS EVERY MORNING BEFORE SCHOOL!! EVEN THE DOG JOINS IN!! 🐶💃';
+                
+                alert('MAXIMUM CRINGE RESTORED! 💖✨');
+            }
+        }
+        
+        // Add event listener for Enter key in comment input
+        document.getElementById('newComment').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                addComment();
             }
         });
+        
+        // Initialize with some floating emojis
+        window.onload = function() {
+            createFloatingEmoji();
+        };
     </script>
 </body>
 </html>
-```
